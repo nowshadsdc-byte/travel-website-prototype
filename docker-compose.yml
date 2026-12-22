@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: air-confidence-bd:latest
+    container_name: air-confidence-bd
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
